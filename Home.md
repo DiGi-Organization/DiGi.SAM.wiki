@@ -2,6 +2,8 @@
 
 Simple Architectural Model (SAM) domain models and geometric translations mapping architectural entities to analytical models.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki)
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
