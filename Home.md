@@ -1,5 +1,3 @@
-# DiGi.SAM Wiki
-
 Simple Architectural Model (SAM) domain models and geometric translations mapping architectural entities to analytical models.
 
 * **Target Framework:** `netstandard2.0`
